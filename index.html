@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medianera | Reformas de pisos, cocinas y baños en Lleida</title>
+  <meta name="description" content="Reformas de pisos, cocinas y baños en Lleida con precio cerrado y fecha de entrega por escrito. Calcula una estimación en un minuto.">
+  <!-- Es una demo con una empresa ficticia: no debe salir en Google. Quita esta línea en una web real. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f6c700">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f6c700' d='M0 0h32v32H0z'/%3E%3Cpath fill='%231d2427' d='M6 6h5v20H6zM11 13h15v5H11z'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="logo" href="#contenido">
+        <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 4h6v24H4zM10 13h18v6H10z"/></svg>
+        Medianera
+      </a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#calcula">Precios</a>
+        <a href="#obra">Cómo trabajamos</a>
+        <a href="#dudas">Dudas</a>
+      </nav>
+      <a class="cabecera__tel" href="tel:+34600000000">600 000 000</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="portada contenedor">
+      <div class="portada__texto">
+        <h1>Dinos qué pared te sobra</h1>
+        <p class="portada__sub">Reformamos pisos, cocinas y baños en Lleida. Sabrás el precio y la fecha de entrega antes de que entre el primer albañil.</p>
+        <div class="botones">
+          <a class="boton" href="#calcula">Calcular mi reforma</a>
+          <a class="boton boton--linea" href="#contacto">Pedir una visita</a>
+        </div>
+      </div>
+
+      <div class="plano" id="plano" data-fase="obra">
+        <fieldset class="fases">
+          <legend class="oculto">Fase de la reforma que se ve en el plano</legend>
+          <label><input type="radio" name="fase" value="antes"><span>Antes</span></label>
+          <label><input type="radio" name="fase" value="obra" checked><span>Obra</span></label>
+          <label><input type="radio" name="fase" value="despues"><span>Después</span></label>
+        </fieldset>
+
+        <svg class="plano__svg" viewBox="8 8 624 456" role="img" aria-labelledby="planoTexto">
+          <!-- Muebles y nombres: antes -->
+          <g class="capa c-antes muebles">
+            <path d="M28 28h30v182h-30zM36 60h14v26h-14zM36 130h14v34h-14z"/>
+            <path d="M40 400h130v42h-130zM40 414h130M200 330h60v44h-60z"/>
+            <path d="M345 28h90v110h-90zM345 58h90M520 28h70v100h-70zM520 56h70"/>
+          </g>
+          <g class="capa c-antes rotulos">
+            <text x="118" y="108">Cocina</text><text x="118" y="130" class="m2">9 m²</text>
+            <text x="150" y="330">Salón</text><text x="150" y="352" class="m2">14 m²</text>
+            <text x="390" y="172">Dormitorio</text><text x="545" y="172">Dormitorio</text>
+          </g>
+          <!-- Muebles y nombres: después -->
+          <g class="capa c-despues muebles">
+            <path d="M28 28h154v30h-154zM60 34h34v18h-34zM124 34h26v18h-26z"/>
+            <path d="M62 112h96v36h-96z"/>
+            <path d="M40 400h150v42h-150zM40 414h150M80 340h70v34h-70zM222 300h50v90h-50z"/>
+            <path d="M480 28h100v116h-100zM480 60h100"/>
+            <path d="M318 28h72v42h-72zM322 90h26v34h-26zM322 142h22v26h-22z"/>
+          </g>
+          <g class="capa c-despues rotulos">
+            <text x="160" y="252">Cocina y salón</text><text x="160" y="276" class="m2">28 m²</text>
+            <text x="530" y="176">Dormitorio</text><text x="530" y="198" class="m2">12 m²</text>
+          </g>
+          <!-- Muebles y nombres que no cambian -->
+          <g class="muebles">
+            <path d="M200 28h44v80h-44zM258 32h34v26h-34zM262 78h26v32h-26z"/>
+            <path d="M340 342h84v102h-84zM340 414h84M500 342h84v102h-84zM500 414h84"/>
+          </g>
+          <g class="rotulos">
+            <text x="250" y="164">Baño</text>
+            <text x="380" y="318">Dormitorio</text><text x="540" y="318">Dormitorio</text>
+          </g>
+          <!-- Paredes que se quedan -->
+          <path class="muro" d="M14 14H626V458H14V262H26V446H614V26H26V225H14Z"/>
+          <path class="muro" d="M186 26h8v193h-8zM306 26h8v193h-8zM186 211h44v8h-44zM270 211h60v8h-60zM370 211h120v8h-120zM530 211h84v8h-84zM296 266h34v8h-34zM370 266h110v8h-110zM520 266h94v8h-94zM296 266h8v180h-8zM456 266h8v180h-8z"/>
+          <path class="ventana" d="M70 20h80M345 20h90M510 20h80M70 452h130M340 452h84M500 452h84"/>
+          <path class="puerta" d="M26 225a37 37 0 0 1 37 37H26"/>
+          <!-- Amarillo: se derriba. Rojo: se construye -->
+          <path class="derribo" d="M26 211h94v8h-94zM160 211h26v8h-26zM26 266h204v8h-204zM270 266h26v8h-26zM466 26h8v185h-8z"/>
+          <path class="nuevo" d="M330 211h40v8h-40zM396 26h8v114h-8zM396 182h8v29h-8z"/>
+        </svg>
+
+        <p class="plano__texto" id="planoTexto" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="calcula" id="calcula">
+      <div class="contenedor calcula__rejilla">
+        <div>
+          <h2>¿Cuánto costaría la tuya?</h2>
+          <p>Elige qué quieres reformar y mueve los metros. El precio exacto te lo damos después de verlo en persona.</p>
+        </div>
+        <form class="calc" id="calc">
+          <fieldset class="opciones">
+            <legend>Quiero reformar</legend>
+            <label><input type="radio" name="tipo" value="bano"><span>El baño</span></label>
+            <label><input type="radio" name="tipo" value="cocina" checked><span>La cocina</span></label>
+            <label><input type="radio" name="tipo" value="piso"><span>Todo el piso</span></label>
+          </fieldset>
+          <label class="metros" for="m2">Superficie <output id="m2Valor" for="m2"></output></label>
+          <input type="range" id="m2" name="m2">
+          <div class="resultado" aria-live="polite">
+            <p class="resultado__precio" id="precio"></p>
+            <p id="plazo"></p>
+          </div>
+          <button class="boton boton--oscuro" type="submit">Pedir visita con estos datos</button>
+          <p class="nota">IVA no incluido. Precios de ejemplo.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contenedor incluye">
+      <h2>Qué entra en el precio</h2>
+      <dl>
+        <div><dt>Baño</dt><dd>Quitar la bañera, fontanería nueva, plato de ducha y mampara, alicatado, sanitarios, luces y pintura del techo.</dd></div>
+        <div><dt>Cocina</dt><dd>Desmontar la vieja, mover tomas de agua y luz, suelo, muebles a medida, encimera y conexión de los electrodomésticos.</dd></div>
+        <div><dt>Piso entero</dt><dd>Todo lo anterior, más derribos y paredes nuevas, instalación eléctrica, suelos, puertas, ventanas y pintura.</dd></div>
+        <div><dt>Siempre</dt><dd>Permiso de obra, protección de zonas comunes, retirada de escombros y limpieza final.</dd></div>
+      </dl>
+    </section>
+
+    <section class="obra" id="obra">
+      <div class="contenedor">
+        <h2>De la visita a las llaves</h2>
+        <ol>
+          <li><h3>Vamos a verlo</h3><p>Medimos, miramos bajantes y paredes de carga, y nos cuentas cómo vives. Gratis y sin compromiso.</p></li>
+          <li><h3>Recibes plano y precio</h3><p>Un plano como el de arriba y un presupuesto por partidas. En una semana.</p></li>
+          <li><h3>Hacemos la obra</h3><p>Una persona responsable y fotos cada viernes. Si algo cambia, lo apruebas tú antes.</p></li>
+          <li><h3>Lo repasamos contigo</h3><p>Recorremos la casa juntos y apuntamos los retoques. El último pago se hace cuando están terminados.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contenedor dudas" id="dudas">
+      <h2>Lo que todo el mundo pregunta</h2>
+      <div>
+        <details open><summary>¿Puedo vivir en casa durante la obra?</summary><p>Si es un baño o una cocina, sí, aunque unos días será incómodo. Si reformamos el piso entero, es mejor que busques otro sitio.</p></details>
+        <details><summary>¿Se puede tirar cualquier pared?</summary><p>No. Las de carga aguantan el edificio y necesitan un proyecto técnico. En la visita vemos cuáles son.</p></details>
+        <details><summary>¿Y si aparece algo que no estaba previsto?</summary><p>Paramos, te lo enseñamos y te damos el precio por escrito. No seguimos hasta que lo aceptas.</p></details>
+        <details><summary>¿Cómo se paga?</summary><p>Una parte al empezar, el resto según avanza la obra y el último pago al entregar.</p></details>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <div class="contenedor contacto__rejilla">
+        <div>
+          <h2>Pide tu visita</h2>
+          <p>Te llamamos en un día laborable para acordar la hora.</p>
+          <p>Si lo prefieres, llama al <a href="tel:+34600000000">600 000 000</a> o escribe a <a href="mailto:hola@example.com">hola@example.com</a>.</p>
+        </div>
+        <form id="formulario" novalidate>
+          <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" required><p class="error" hidden>Escribe tu nombre.</p></div>
+          <div class="campo"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" autocomplete="tel" required><p class="error" hidden>Escribe un teléfono de al menos 9 cifras.</p></div>
+          <div class="campo campo--ancho"><label for="mensaje">Qué quieres reformar</label><textarea id="mensaje" name="mensaje" rows="4" required></textarea><p class="error" hidden>Cuéntanos en una frase qué quieres reformar.</p></div>
+          <div class="campo campo--ancho acepto"><input id="acepto" name="acepto" type="checkbox" required><label for="acepto">Acepto que usen mis datos para responder a esta petición.</label><p class="error" hidden>Marca la casilla para poder llamarte.</p></div>
+          <input class="trampa" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="boton" type="submit">Pedir visita</button>
+          <p class="estado" id="estado" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Web de demostración. Medianera es una empresa ficticia y sus precios son inventados.</p>
+      <p>Diseño y desarrollo: <a href="https://github.com/MaxPower4">MaxPower4</a></p>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
